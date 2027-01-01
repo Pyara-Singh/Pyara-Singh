@@ -8,6 +8,14 @@
 ⚡ Fun fact: I enjoy turning simple ideas into useful real-world products 🚀
 
 
+## Featured projects
+
+- **[DockProof](https://github.com/Pyara-Singh/dockproof)** — Human-in-the-loop CI/CD release platform · [Live demo](https://dockproof-eta.vercel.app/)
+- **[RelayShift](https://github.com/Pyara-Singh/RelayShift)** — WebRTC media-server failover · [Demo recording](https://raw.githubusercontent.com/Pyara-Singh/RelayShift/main/media/failover.webm) · [CI runs](https://github.com/Pyara-Singh/RelayShift/actions/workflows/ci.yml)
+- **[WaveDepot](https://github.com/Pyara-Singh/WaveDepot)** — Peer-assisted software update distribution · [Live demo](https://pyara-singh.netlify.app/wavedepot)
+
+[View my portfolio](https://pyara-singh.netlify.app/)
+
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/15795191) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pyara._.7) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pyara-singh-45582832b/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@PyaraSingh_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:singhpyara1999@gmail.com) 
 
