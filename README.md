@@ -12,7 +12,7 @@
 
 - **[DockProof](https://github.com/Pyara-Singh/dockproof)** — Human-in-the-loop CI/CD release platform · [Live demo](https://dockproof-eta.vercel.app/)
 - **[RelayShift](https://github.com/Pyara-Singh/RelayShift)** — WebRTC media-server failover · [Demo recording](https://raw.githubusercontent.com/Pyara-Singh/RelayShift/main/media/failover.webm) · [CI runs](https://github.com/Pyara-Singh/RelayShift/actions/workflows/ci.yml)
-- **[WaveDepot](https://github.com/Pyara-Singh/WaveDepot)** — Peer-assisted software update distribution · [Live demo](https://pyara-singh.netlify.app/wavedepot)
+- **[WaveDepot](https://github.com/Pyara-Singh/WaveDepot)** — Peer-assisted software update distribution · [Live demo](https://wavedepot.onrender.com/)
 
 [View my portfolio](https://pyara-singh.netlify.app/)
 
